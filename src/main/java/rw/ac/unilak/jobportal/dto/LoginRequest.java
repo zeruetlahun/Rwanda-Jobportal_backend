@@ -1,0 +1,9 @@
+package rw.ac.unilak.jobportal.dto;
+
+import lombok.Data;
+
+@Data
+public class LoginRequest {
+    private String email;
+    private String password;
+}
